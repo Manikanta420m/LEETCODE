@@ -1,23 +1,25 @@
 class Solution {
-private:
-    int solve(int i,vector<int>&zero,vector<int>&one,int m,int n,vector<vector<vector<int>>>&dp){
-        if(m<0 or n<0)return -1e9;
-        if(i==one.size())return 0;
-        if(dp[i][m][n]!=-1)return dp[i][m][n];
-        int pick=1+solve(i+1,zero,one,m-zero[i],n-one[i],dp);
-        int not_pick=solve(i+1,zero,one,m,n,dp);
-        return dp[i][m][n]=max(pick,not_pick);
-    }
 public:
+    int siz=0; 
+    vector<pair<int,int>>v;
+    int solve(int idx,int m, int n,vector<vector<vector<int>>>&dp){
+       if(idx==siz){
+          return 0;
+       }
+       if(dp[idx][m][n]!=-1)return dp[idx][m][n];
+       int pick=0;
+       if(m>=v[idx].first and n>=v[idx].second)pick=1+solve(idx+1,m-v[idx].first,n-v[idx].second,dp);
+       int skip=solve(idx+1,m,n,dp);
+       return dp[idx][m][n]=max(pick,skip);
+    }
     int findMaxForm(vector<string>& strs, int m, int n) {
-        int siz=strs.size();
-        vector<int>zero(siz),one(siz);
-        vector<vector<vector<int>>>dp(siz,vector<vector<int>>(m+1,vector<int>(n+1,-1)));
-        for(int i=0;i<siz;i++){
-            int cnt=count(strs[i].begin(),strs[i].end(),'0');
-            zero[i]=cnt;
-            one[i]=strs[i].size()-cnt;
+        siz=strs.size();
+        vector<vector<vector<int>>>dp(siz+1,vector<vector<int>>(m+1,vector<int>(n+1,-1)));
+        for(auto i:strs){
+            int z=count(i.begin(),i.end(),'0');
+            int o=count(i.begin(),i.end(),'1');
+            v.push_back({z,o});
         }
-        return solve(0,zero,one,m,n,dp);
+        return solve(0,m,n,dp);
     }
 };
