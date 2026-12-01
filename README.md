@@ -2293,4 +2293,12 @@ The goal of this repository is to:<br>
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Manikanta420m/LEETCODE/tree/master/3934-smallest-unique-subarray) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0474-ones-and-zeroes](https://github.com/Manikanta420m/LEETCODE/tree/master/0474-ones-and-zeroes) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0474-ones-and-zeroes](https://github.com/Manikanta420m/LEETCODE/tree/master/0474-ones-and-zeroes) |
 <!---LeetCode Topics End-->
