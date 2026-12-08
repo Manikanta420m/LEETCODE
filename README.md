@@ -2277,6 +2277,7 @@ The goal of this repository is to:<br>
 | [0180-consecutive-numbers](https://github.com/Manikanta420m/LEETCODE/tree/master/0180-consecutive-numbers) |
 | [0184-department-highest-salary](https://github.com/Manikanta420m/LEETCODE/tree/master/0184-department-highest-salary) |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Manikanta420m/LEETCODE/tree/master/0570-managers-with-at-least-5-direct-reports) |
+| [1164-product-price-at-a-given-date](https://github.com/Manikanta420m/LEETCODE/tree/master/1164-product-price-at-a-given-date) |
 | [1193-monthly-transactions-i](https://github.com/Manikanta420m/LEETCODE/tree/master/1193-monthly-transactions-i) |
 | [1934-confirmation-rate](https://github.com/Manikanta420m/LEETCODE/tree/master/1934-confirmation-rate) |
 ## Prime Factorization
