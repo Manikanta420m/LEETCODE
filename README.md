@@ -316,6 +316,7 @@ The goal of this repository is to:<br>
 | [3488-closest-equal-element-queries](https://github.com/Manikanta420m/LEETCODE/tree/master/3488-closest-equal-element-queries) |
 | [3490-find-the-maximum-length-of-valid-subsequence-i](https://github.com/Manikanta420m/LEETCODE/tree/master/3490-find-the-maximum-length-of-valid-subsequence-i) |
 | [3491-find-the-maximum-length-of-valid-subsequence-ii](https://github.com/Manikanta420m/LEETCODE/tree/master/3491-find-the-maximum-length-of-valid-subsequence-ii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Manikanta420m/LEETCODE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/Manikanta420m/LEETCODE/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Manikanta420m/LEETCODE/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Manikanta420m/LEETCODE/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -923,6 +924,7 @@ The goal of this repository is to:<br>
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/Manikanta420m/LEETCODE/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
 | [3383-taking-maximum-energy-from-the-mystic-dungeon](https://github.com/Manikanta420m/LEETCODE/tree/master/3383-taking-maximum-energy-from-the-mystic-dungeon) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Manikanta420m/LEETCODE/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Manikanta420m/LEETCODE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3578-count-partitions-with-max-min-difference-at-most-k](https://github.com/Manikanta420m/LEETCODE/tree/master/3578-count-partitions-with-max-min-difference-at-most-k) |
 | [3616-make-array-elements-equal-to-zero](https://github.com/Manikanta420m/LEETCODE/tree/master/3616-make-array-elements-equal-to-zero) |
 | [3618-find-the-original-typed-string-ii](https://github.com/Manikanta420m/LEETCODE/tree/master/3618-find-the-original-typed-string-ii) |
@@ -1044,6 +1046,7 @@ The goal of this repository is to:<br>
 | [3437-maximum-total-damage-with-spell-casting](https://github.com/Manikanta420m/LEETCODE/tree/master/3437-maximum-total-damage-with-spell-casting) |
 | [3490-find-the-maximum-length-of-valid-subsequence-i](https://github.com/Manikanta420m/LEETCODE/tree/master/3490-find-the-maximum-length-of-valid-subsequence-i) |
 | [3491-find-the-maximum-length-of-valid-subsequence-ii](https://github.com/Manikanta420m/LEETCODE/tree/master/3491-find-the-maximum-length-of-valid-subsequence-ii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Manikanta420m/LEETCODE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Manikanta420m/LEETCODE/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/Manikanta420m/LEETCODE/tree/master/3524-find-x-value-of-array-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Manikanta420m/LEETCODE/tree/master/3534-path-existence-queries-in-a-graph-ii) |
@@ -2361,4 +2364,8 @@ The goal of this repository is to:<br>
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Manikanta420m/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Manikanta420m/LEETCODE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
