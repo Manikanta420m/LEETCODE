@@ -169,6 +169,7 @@ The goal of this repository is to:<br>
 | [1914-cyclically-rotating-a-grid](https://github.com/Manikanta420m/LEETCODE/tree/master/1914-cyclically-rotating-a-grid) |
 | [1917-maximum-average-pass-ratio](https://github.com/Manikanta420m/LEETCODE/tree/master/1917-maximum-average-pass-ratio) |
 | [1940-maximum-xor-for-each-query](https://github.com/Manikanta420m/LEETCODE/tree/master/1940-maximum-xor-for-each-query) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Manikanta420m/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Manikanta420m/LEETCODE/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1975-maximum-matrix-sum](https://github.com/Manikanta420m/LEETCODE/tree/master/1975-maximum-matrix-sum) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Manikanta420m/LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -1247,6 +1248,7 @@ The goal of this repository is to:<br>
 | [1871-jump-game-vii](https://github.com/Manikanta420m/LEETCODE/tree/master/1871-jump-game-vii) |
 | [1927-sum-game](https://github.com/Manikanta420m/LEETCODE/tree/master/1927-sum-game) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/Manikanta420m/LEETCODE/tree/master/1930-unique-length-3-palindromic-subsequences) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Manikanta420m/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2075-decode-the-slanted-ciphertext](https://github.com/Manikanta420m/LEETCODE/tree/master/2075-decode-the-slanted-ciphertext) |
 | [2079-delete-duplicate-folders-in-system](https://github.com/Manikanta420m/LEETCODE/tree/master/2079-delete-duplicate-folders-in-system) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Manikanta420m/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -1535,6 +1537,7 @@ The goal of this repository is to:<br>
 | [1697-checking-existence-of-edge-length-limited-paths](https://github.com/Manikanta420m/LEETCODE/tree/master/1697-checking-existence-of-edge-length-limited-paths) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Manikanta420m/LEETCODE/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1861-rotating-the-box](https://github.com/Manikanta420m/LEETCODE/tree/master/1861-rotating-the-box) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Manikanta420m/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Manikanta420m/LEETCODE/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Manikanta420m/LEETCODE/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Manikanta420m/LEETCODE/tree/master/2161-partition-array-according-to-given-pivot) |
