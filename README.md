@@ -433,6 +433,7 @@ The goal of this repository is to:<br>
 | [0067-add-binary](https://github.com/Manikanta420m/LEETCODE/tree/master/0067-add-binary) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Manikanta420m/LEETCODE/tree/master/0166-fraction-to-recurring-decimal) |
 | [0231-power-of-two](https://github.com/Manikanta420m/LEETCODE/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/Manikanta420m/LEETCODE/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Manikanta420m/LEETCODE/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Manikanta420m/LEETCODE/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/Manikanta420m/LEETCODE/tree/master/0343-integer-break) |
@@ -2143,6 +2144,7 @@ The goal of this repository is to:<br>
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Manikanta420m/LEETCODE/tree/master/0319-bulb-switcher) |
 | [2503-longest-subarray-with-maximum-bitwise-and](https://github.com/Manikanta420m/LEETCODE/tree/master/2503-longest-subarray-with-maximum-bitwise-and) |
 | [2837-minimum-operations-to-make-the-integer-zero](https://github.com/Manikanta420m/LEETCODE/tree/master/2837-minimum-operations-to-make-the-integer-zero) |
 | [3462-vowels-game-in-a-string](https://github.com/Manikanta420m/LEETCODE/tree/master/3462-vowels-game-in-a-string) |
