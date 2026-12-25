@@ -447,6 +447,7 @@ The goal of this repository is to:<br>
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Manikanta420m/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Manikanta420m/LEETCODE/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Manikanta420m/LEETCODE/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Manikanta420m/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0679-24-game](https://github.com/Manikanta420m/LEETCODE/tree/master/0679-24-game) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Manikanta420m/LEETCODE/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0788-rotated-digits](https://github.com/Manikanta420m/LEETCODE/tree/master/0788-rotated-digits) |
@@ -611,6 +612,7 @@ The goal of this repository is to:<br>
 | [0342-power-of-four](https://github.com/Manikanta420m/LEETCODE/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/Manikanta420m/LEETCODE/tree/master/0371-sum-of-two-integers) |
 | [0401-binary-watch](https://github.com/Manikanta420m/LEETCODE/tree/master/0401-binary-watch) |
+| [0672-bulb-switcher-ii](https://github.com/Manikanta420m/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Manikanta420m/LEETCODE/tree/master/0693-binary-number-with-alternating-bits) |
 | [0756-pyramid-transition-matrix](https://github.com/Manikanta420m/LEETCODE/tree/master/0756-pyramid-transition-matrix) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Manikanta420m/LEETCODE/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
@@ -1941,6 +1943,7 @@ The goal of this repository is to:<br>
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Manikanta420m/LEETCODE/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0386-lexicographical-numbers](https://github.com/Manikanta420m/LEETCODE/tree/master/0386-lexicographical-numbers) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Manikanta420m/LEETCODE/tree/master/0417-pacific-atlantic-water-flow) |
+| [0672-bulb-switcher-ii](https://github.com/Manikanta420m/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/Manikanta420m/LEETCODE/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Manikanta420m/LEETCODE/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Manikanta420m/LEETCODE/tree/master/0743-network-delay-time) |
@@ -1996,6 +1999,7 @@ The goal of this repository is to:<br>
 | [0407-trapping-rain-water-ii](https://github.com/Manikanta420m/LEETCODE/tree/master/0407-trapping-rain-water-ii) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Manikanta420m/LEETCODE/tree/master/0417-pacific-atlantic-water-flow) |
 | [0433-minimum-genetic-mutation](https://github.com/Manikanta420m/LEETCODE/tree/master/0433-minimum-genetic-mutation) |
+| [0672-bulb-switcher-ii](https://github.com/Manikanta420m/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/Manikanta420m/LEETCODE/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Manikanta420m/LEETCODE/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Manikanta420m/LEETCODE/tree/master/0743-network-delay-time) |
